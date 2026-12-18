@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>BOREALIS — Вопросы</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extras.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="faq-page">
+
+    <header class="topbar" id="topbar">
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="topnav">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="topnav" id="topnav" aria-label="Меню сайта">
+            <a href="index.html#top" class="nav-link" style="--i:0"><i>01</i><span>Главная</span></a>
+            <a href="index.html#cases" class="nav-link" style="--i:1"><i>02</i><span>Кейсы</span></a>
+            <a href="index.html#technologies" class="nav-link" style="--i:2"><i>03</i><span>Технологии</span></a>
+            <a href="compare.html" class="nav-link" style="--i:3"><i>04</i><span>До и после</span></a>
+            <a href="faq.html" class="nav-link is-current" style="--i:4"><i>05</i><span>Вопросы</span></a>
+        </nav>
+    </header>
+
+    <main class="extras-wrap">
+        <section class="xs" id="faq">
+            <h2 class="xs-title">Отвечаем заранее</h2>
+            <div class="faq-v1">
+                <div class="pc" data-chat>
+                    <div class="pc-top">
+                        <span class="pc-dots"><i></i><i></i><i></i></span>
+                        <span class="pc-title">BOREALIS — терминал</span>
+                        <span class="pc-status">online</span>
+                    </div>
+                    <div class="pc-screen">
+                        <div class="tg-head">
+                            <span class="tg-ava">B</span>
+                            <span class="tg-who"><b>BOREALIS</b><small>студия · онлайн</small></span>
+                        </div>
+                        <div class="tg-log" role="log" aria-live="polite"></div>
+                        <div class="tg-quick"></div>
+                    </div>
+                    <div class="pc-stand"><i></i></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="extras.js" defer></script>
+</body>
+</html>
